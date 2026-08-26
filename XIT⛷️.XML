@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- VIZX HEATRICK LEGIT CONTROL ENGINE -->
+<mconfig>
+
+  <configuration>
+
+    <feature name="VIZX HEATRICK LEGIT" target="freefire">
+      <description><![CDATA[
+        HEATRICK LEGIT MODE:
+        - Subida de mira más reactiva
+        - Sensibilidad rápida pero controlada
+        - Micro ajustes precisos
+        - Estabilidad en ráfagas
+        - Protección anti sobrepaso
+      ]]></description>
+
+      <blocks>
+        <block name="HEATRICK TOUCH CORE"/>
+        <block name="HEATRICK SENS CORE"/>
+        <block name="HEATRICK VERTICAL CORE"/>
+        <block name="HEATRICK PRECISION CORE"/>
+        <block name="HEATRICK STABILITY CORE"/>
+      </blocks>
+    </feature>
+
+    <!-- TOUCH -->
+    <configBlock name="HEATRICK TOUCH CORE">
+      <contents><![CDATA[
+<HEATRICK_TOUCH_ENGINE enabled="true">
+
+  <TOUCH_CORE>
+    <TOUCH_SAMPLING value="HIGH"/>
+    <INPUT_DELAY value="LOW"/>
+    <DRAG_RESPONSE value="FAST"/>
+    <TAP_RESPONSE value="FAST"/>
+    <SYNC_MODE value="OPTIMIZED"/>
+    <SMOOTH_RECOVERY value="TRUE"/>
+  </TOUCH_CORE>
+
+</HEATRICK_TOUCH_ENGINE>
+      ]]></contents>
+    </configBlock>
+
+    <!-- SENS -->
+    <configBlock name="HEATRICK SENS CORE">
+      <contents><![CDATA[
+<HEATRICK_SENS_ENGINE enabled="true">
+
+  <SENS_CORE>
+    <GLOBAL value="HIGH_BALANCED"/>
+    <RED_DOT value="FAST_CONTROLLED"/>
+    <X2_SCOPE value="STABLE_FAST"/>
+    <X4_SCOPE value="SMOOTH_FAST"/>
+    <SNIPER value="PRECISE"/>
+    <TRANSITION_SPEED value="FAST"/>
+  </SENS_CORE>
+
+</HEATRICK_SENS_ENGINE>
+      ]]></contents>
+    </configBlock>
+
+    <!-- VERTICAL -->
+    <configBlock name="HEATRICK VERTICAL CORE">
+      <contents><![CDATA[
+<HEATRICK_VERTICAL_ENGINE enabled="true">
+
+  <VERTICAL_CORE>
+    <RISE_SPEED value="FAST_CONTROLLED"/>
+    <DRAG_ASSIST value="MEDIUM"/>
+    <OVERSHOOT_PROTECTION value="TRUE"/>
+    <STABILITY_LOCK value="TRUE"/>
+    <RECOVERY_RATE value="SMOOTH_FAST"/>
+  </VERTICAL_CORE>
+
+</HEATRICK_VERTICAL_ENGINE>
+      ]]></contents>
+    </configBlock>
+
+    <!-- PRECISION -->
+    <configBlock name="HEATRICK PRECISION CORE">
+      <contents><![CDATA[
+<HEATRICK_PRECISION_ENGINE enabled="true">
+
+  <PRECISION_CORE>
+    <MICRO_ALIGNMENT value="TRUE"/>
+    <FINE_TUNE value="HIGH"/>
+    <ANTI_SHAKE value="TRUE"/>
+    <ANTI_JITTER value="TRUE"/>
+    <CORRECTION_SPEED value="BALANCED_FAST"/>
+  </PRECISION_CORE>
+
+</HEATRICK_PRECISION_ENGINE>
+      ]]></contents>
+    </configBlock>
+
+    <!-- STABILITY -->
+    <configBlock name="HEATRICK STABILITY CORE">
+      <contents><![CDATA[
+<HEATRICK_STABILITY_ENGINE enabled="true">
+
+  <STABILITY_CORE>
+    <SPRAY_CONTROL value="MEDIUM"/>
+    <RECOIL_BALANCE value="LOW"/>
+    <FRAME_SYNC value="TRUE"/>
+    <MOVEMENT_DAMPING value="BALANCED"/>
+  </STABILITY_CORE>
+
+</HEATRICK_STABILITY_ENGINE>
+      ]]></contents>
+    </configBlock>
+
+  </configuration>
+
+</mconfig>
